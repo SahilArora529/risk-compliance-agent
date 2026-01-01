@@ -1,0 +1,3 @@
+Sensitive data is encrypted at rest using AES-256.
+Encryption keys are managed using a centralized KMS.
+Access to encrypted data is restricted via IAM policies.
